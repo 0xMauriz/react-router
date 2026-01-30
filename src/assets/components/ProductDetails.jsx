@@ -20,11 +20,14 @@ function ProductDetails() {
 
     return (
         <>
-            <div>
-                <h2>
-                    <ProductDetailsCard
-                        name={product.name} />
-                </h2>
+            <div className="w-100 d-flex justify-content-around">
+                <ProductDetailsCard
+                    key={product.id}
+                    title={product.name}
+                    price={product.price}
+                    description={product.description}
+                    image={product.image}
+                />
             </div>
         </>
     )

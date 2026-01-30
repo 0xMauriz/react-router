@@ -1,6 +1,11 @@
+import { Link } from 'react-router-dom'
+import { useNavigate, useParams } from "react-router-dom"
+
+
+
 function CreateCard(props) {
 
-    const { title, price, description, category, image } = props
+    const { id, title, price, description, category, image } = props
 
     return (
         <>
@@ -11,6 +16,10 @@ function CreateCard(props) {
                     <p className='w-100 fs-5 mt-3 text-white'>Price: <span className="mx-3">{price}</span></p>
                 </div>
                 <p className='w-100 fs-5 text-white pt-4'>{description}</p>
+
+                <Link to={`/products/${id}`} className='btn btn-primary'>
+                    See the details
+                </Link>
             </div>
         </>
     )
